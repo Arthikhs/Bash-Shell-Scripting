@@ -187,8 +187,8 @@ Scripts for AWS, Docker, and DevOps automation tasks.
 Instance i-0123456789abcdef0 status: running
 
 # p2uploadfilestoawss3.sh
-upload: ./file.txt to s3://my-s3-bucket/file.txt
-Files uploaded to s3://my-s3-bucket/
+upload: ./file.txt to s3://your-s3-bucket/file.txt
+Files uploaded to s3://your-s3-bucket/
 
 # p3createatimesstampbasedbackupofadirctory.sh
 Backup created: /path/to/backups/backup_20240101_120000.tar.gz
